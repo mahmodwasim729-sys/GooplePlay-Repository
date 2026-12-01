@@ -48,6 +48,13 @@
       "version": "1.3.0",
       "package_name": "io.github.order52.shizukutermux",
       "icon": "icons\/shizuku-termux-1796163184668.png"
+    },
+    {
+      "name": "ShizuStore",
+      "download_url": "https:\/\/github.com\/yonukitube\/Application-Library\/releases\/download\/Applications\/ShizuStore-1.5.2.apk",
+      "version": "1.5.2",
+      "package_name": "me.timschneeberger.shizustore",
+      "icon": "icons\/shizustore-1796163363666.png"
     }
   ]
 }
