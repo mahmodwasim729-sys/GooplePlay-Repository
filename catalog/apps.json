@@ -41,6 +41,13 @@
       "version": "2.0.13",
       "package_name": "com.github.gotify",
       "icon": "icons\/alertify-1796163029598.png"
+    },
+    {
+      "name": "Shizuku Termux",
+      "download_url": "https:\/\/github.com\/yonukitube\/Application-Library\/releases\/download\/Applications\/ShizukuTermux.apk",
+      "version": "1.3.0",
+      "package_name": "io.github.order52.shizukutermux",
+      "icon": "icons\/shizuku-termux-1796163184668.png"
     }
   ]
 }
