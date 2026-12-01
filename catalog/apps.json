@@ -20,6 +20,13 @@
       "version": "2.2.0",
       "package_name": "com.videoplatform",
       "icon": "icons\/i-tube-1796140716003.png"
+    },
+    {
+      "name": "Yono PC Keyboard",
+      "download_url": "https:\/\/github.com\/yonukitube\/Yono-PC-keyboard\/releases\/download\/Keyboard\/Yono.PC.Keyboard.0.2.0.apk",
+      "version": "0.2.0",
+      "package_name": "com.yonuk.yonopckeyboard",
+      "icon": "icons\/yono-pc-keyboard-1796143689002.png"
     }
   ]
 }
