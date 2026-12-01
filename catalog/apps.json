@@ -27,6 +27,13 @@
       "version": "0.2.0",
       "package_name": "com.yonuk.yonopckeyboard",
       "icon": "icons\/yono-pc-keyboard-1796143689002.png"
+    },
+    {
+      "name": "TermuxGPT",
+      "download_url": "https:\/\/github.com\/yonukitube\/TermuxGPT\/releases\/download\/v1.0.0\/TermuxGPT-v1.0.0.apk",
+      "version": "1.0",
+      "package_name": "com.termuxgpt.app",
+      "icon": "icons\/termuxgpt-1796143935370.png"
     }
   ]
 }
