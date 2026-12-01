@@ -5,6 +5,13 @@
       "download_url": "https:\/\/github.com\/rayanwasim259-hue\/To\/releases\/download\/Gg\/Press.apk",
       "version": "6.7",
       "icon": "icons\/press-1796128454857.png"
+    },
+    {
+      "name": "YonoDuck",
+      "download_url": "https:\/\/github.com\/yonukitube\/YonoDuck\/releases\/download\/no\/YonoDuck.0.1.0.Bata.apk",
+      "version": "0.1.0",
+      "package_name": "com.yonukitube.yonoduck",
+      "icon": "icons\/yonoduck-1796133206798.png"
     }
   ]
 }
