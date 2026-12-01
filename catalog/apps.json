@@ -13,6 +13,13 @@
       "version": "0.1.0",
       "package_name": "com.yonukitube.yonoduck",
       "icon": "icons\/yonoduck-1796133206798.png"
+    },
+    {
+      "name": "i.Tube",
+      "download_url": "https:\/\/github.com\/yonukitube\/i.tube\/releases\/download\/v2.2.0\/i.tube.v2.2.0.apk",
+      "version": "2.2.0",
+      "package_name": "com.videoplatform",
+      "icon": "icons\/i-tube-1796140716003.png"
     }
   ]
 }
