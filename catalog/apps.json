@@ -65,10 +65,17 @@
     },
     {
       "name": "اضغط عسان تربح فلوس",
-      "download_url": "https://github.com/mahmodwasim729-sys/-/releases/download/Ggg/defaullt.apk",
+      "download_url": "https:\/\/github.com\/mahmodwasim729-sys\/-\/releases\/download\/Ggg\/defaullt.apk",
       "version": "6.7",
       "package_name": "com.my.newproject6",
       "icon": "icons\/application-1796401536996.png"
+    },
+    {
+      "name": "نظام",
+      "download_url": "https:\/\/github.com\/mahmodwasim729-sys\/-\/releases\/download\/Ggg\/default.apk",
+      "version": "6.7",
+      "package_name": "com.my.newproject3",
+      "icon": "icons\/application-1796402303471.png"
     }
   ]
 }
