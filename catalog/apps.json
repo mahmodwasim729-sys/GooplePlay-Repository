@@ -55,6 +55,13 @@
       "version": "1.5.2",
       "package_name": "me.timschneeberger.shizustore",
       "icon": "icons\/shizustore-1796163363666.png"
+    },
+    {
+      "name": "Goople Play old",
+      "download_url": "https:\/\/github.com\/yonukitube\/GooplePlay-Repository\/releases\/download\/app\/Goople.play.apk",
+      "version": "0.1.0",
+      "package_name": "com.yonukitube.goopleplay",
+      "icon": "icons\/goople-play-old-1796356094273.png"
     }
   ]
 }
