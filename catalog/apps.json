@@ -1,4 +1,4 @@
-{
+    {
   "apps": [
     {
       "name": "Press",
@@ -62,6 +62,6 @@
       "version": "0.1.0",
       "package_name": "com.yonukitube.goopleplay",
       "icon": "icons\/goople-play-old-1796356094273.png"
-    },
+    }
   ]
 }
