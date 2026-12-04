@@ -1,0 +1,13 @@
+GooplePlay is an Android application catalog and installer.
+
+Features:
+- Browse a catalog of Android applications.
+- View basic APK metadata before installation.
+- Download and install applications with Shizuku support.
+- Submit applications to the catalog through GitHub pull requests.
+
+The catalog is hosted on GitHub. The optional submission workflow uses GitHub services.
+
+Some applications listed in the catalog may be proprietary software. Third-party applications have their own licenses and distribution terms.
+
+APK downloads come from external sources. Users must explicitly approve downloads and installations. GooplePlay extracts basic APK metadata but does not independently verify application safety.

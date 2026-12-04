@@ -1,0 +1,3 @@
+GooplePlay 0.1.1:
+- Updated application version.
+- Added app screenshots for the open-source release.
