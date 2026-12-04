@@ -62,6 +62,13 @@
       "version": "0.1.0",
       "package_name": "com.yonukitube.goopleplay",
       "icon": "icons\/goople-play-old-1796356094273.png"
+    },
+    {
+      "name": "اضغط عسان تربح فلوس",
+      "download_url": "https:\/\/github.com\/mahmodwasim729-sys\/-\/releases\/download\/%D8%A7%D8%A7\/default.apk",
+      "version": "6.7",
+      "package_name": "com.my.newproject6",
+      "icon": "icons\/application-1796401536996.png"
     }
   ]
 }
